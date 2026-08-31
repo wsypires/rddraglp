@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .text-stroke-1 {
+    -webkit-text-stroke: 1px currentColor;
+  }
+  .text-stroke-white {
+    -webkit-text-stroke: 1px #f0f0f0;
+  }
+  .text-stroke-red {
+    -webkit-text-stroke: 1px #ff0000;
+  }
+  .text-stroke-2-white {
+    -webkit-text-stroke: 2px #f0f0f0;
+  }
+  .text-stroke-2-red {
+    -webkit-text-stroke: 2px #ff0000;
+  }
+}
+
+/* Custom Artistic Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff0000;
+}

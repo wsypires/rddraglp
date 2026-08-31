@@ -1,0 +1,6 @@
+{
+  "name": "Redragon H25 Pro - Headset Gamer",
+  "description": "Landing page de alta conversão para o Headset Gamer Redragon H25 Pro com áudio espacial 7.1, drivers de 53mm, microfone com cancelamento de ruído e iluminação RGB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
